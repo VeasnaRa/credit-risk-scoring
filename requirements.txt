@@ -1,0 +1,12 @@
+# Core data manipulation
+pandas
+numpy
+scikit-learn
+matplotlib
+seaborn
+# Statistical tests & collinearity diagnostics (Mann-Whitney, Chi2, VIF, CIs)
+scipy
+statsmodels
+
+# Notebook execution kernel
+ipykernel
