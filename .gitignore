@@ -13,6 +13,7 @@ env/
 hmeq.csv
 # Jupyter Notebook checkpoints
 .ipynb_checkpoints/
+notebooks/01_eda.ipynb
 
 # Environment variables & secrets
 .env
@@ -35,3 +36,7 @@ desktop.ini
 # Logs
 *.log
 PROJECT.md
+
+# Output files
+outputs/
+src/

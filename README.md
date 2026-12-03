@@ -39,13 +39,20 @@ Credit risk modeling project for the **Master 2 IMSD Credit Scoring** course, pr
 ```text
 credit-scoring/
 ├── data/
-│   └── hmeq.csv            # Raw dataset (read-only)
+│   └── hmeq.csv                        # Raw dataset (read-only)
 ├── src/
 │   ├── __init__.py
-│   ├── config.py           # Paths, random seed, dataset schema
-│   └── preprocessing.py    # Data loading, validation, stratified split
-├── PROJECT.md              # Phased roadmap, task checklist, and decision log
-├── requirements.txt        # Stage-by-stage Python dependencies
+│   ├── config.py                       # Paths, random seed, CV folds, dataset schema
+│   ├── preprocessing.py                # Data loading, hygiene checks, stratified split & CV
+│   └── stats_tests.py                  # Univariate, MNAR tests, Mann-Whitney, Chi2/V, VIF, DeLong
+├── notebooks/
+│   ├── 00_basic_eda.ipynb              # Step-by-step raw data preview, missingness & basic EDA
+│   └── 01_eda_and_missingness.ipynb    # Formal train-only statistical audit, MNAR & VIF tests
+├── outputs/
+│   ├── figures/                        # 300-DPI report-ready PNG figures
+│   └── tables/                         # Summary CSV tables for the .doc report
+├── PROJECT.md                          # Phased roadmap, task checklist, and decision log
+├── requirements.txt                    # Stage-by-stage Python dependencies
 └── README.md
 ```
 
